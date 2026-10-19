@@ -35,3 +35,7 @@ Jinwoo Jeong, Sang-hyo Park. "A Compressed Dataset and a Detection-Denoising Fra
 
 [4] Jehee Kim, Dong-hwi Kim, Chaewon Moon, Yoonho Lee, Eunji Kim,
 Jinwoo Jeong, Sang-hyo Park. "Performance Analysis of VGGT with Denoising under Various Compression Levels in Lossy Compression." Journal of Broadcast Engineering, 2026. DOI: 10.5909/JBE.2026.31.1.2
+
+[5] Lee, Y., Kim, K., Song, H., Jeong, J., & Park, S. (2026-06-18). A Case Study on the Robustness of 3D Gaussian
+Splatting in Snowy Scenes and the Eﬀects of 2D Pre-processing Across Pose Estimation Methods. 한국방송미디어공
+학회 학술발표대회 논문집, 제주. [https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12902824](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12902824)
